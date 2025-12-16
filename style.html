@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+        background-color: rgb(232, 212, 232);
+      }
+      .menu,
+      ul {
+        list-style-type: none;
+      }
+      .menu > li {
+        float: left;
+      }
+      .menu li a {
+        display: block;
+        width: 100px;
+        height: 40px;
+        line-height: 40px;
+        text-align: center;
+        background-color: rgb(232, 136, 214);
+        color: white;
+        text-decoration: none;
+      }
+      .menu li a:hover {
+        background-color: rgb(203, 165, 230);
+      }
+      .menu li ul {
+        display: none;
+      }
+      .menu li:hover ul {
+        display: block;
+      }
+      .menu li::after {
+        content: "";
+        display: block;
+        border-bottom: 5px solid rgb(94, 43, 130);
+        width: 0;
+        margin: 0 auto;
+        transition: 1s;
+      }
+      .menu li:hover::after {
+        width: 100%;
+      }
+    </style>
+  </head>
+  <body>
+    <div style="margin-left: 35%">
+      <ul class="menu">
+        <li><a href="./">Home Page</a></li>
+        <li><a href="./about-me.html">About me</a></li>
+        <li><a href="./contact-us.html">Contact Us</a></li>
+        <li>
+          <a href="#">Blog</a>
+          <ul>
+            <li><a href="#">Post 01</a></li>
+            <li><a href="#">Post 02</a></li>
+            <li><a href="#">Post 03</a></li>
+            <li><a href="#">Post 04</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </body>
+</html>

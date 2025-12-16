@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .form-label {
+        display: block;
+      }
+      .mb-2 {
+        margin-bottom: 0.75rem;
+      }
+      #login {
+        width: 170px;
+        margin-top: 30px;
+      }
+    </style>
+  </head>
+  <body style="background-color: rgb(197, 190, 207)">
+    <h1 style="text-align: center; margin-top: 100px">Log in</h1>
+    <hr />
+    <div style="margin-top: 100px; text-align: center">
+      <form action="">
+        <div class="mb-2">
+          <label class="form-label" for="userName">User Name</label>
+          <input id="userName" name="UserName" type="text" />
+        </div>
+
+        <div class="mb-2" style="margin-top: 30px">
+          <label class="form-label" for="password">Password</label>
+          <input id="password" name="Password" type="password" />
+        </div>
+
+        <div class="mb-2" style="margin-top: 20px">
+          <input id="rememberMe" name="RememberMe" type="checkbox" />
+          <label for="rememberMe">Remember me</label>
+        </div>
+        <button id="login">Log in</button>
+      </form>
+    </div>
+  </body>
+</html>

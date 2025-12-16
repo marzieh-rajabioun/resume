@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      .grid-container {
+        display: grid;
+        grid-template-columns: 3fr 4fr 3fr;
+        grid-template-rows: 1fr 1fr 1fr 2fr 4fr;
+        background-color: white;
+        height: 100vh;
+      }
+      .header {
+        grid-column: 1/4;
+        grid-row: 1/2;
+        background-color: white;
+      }
+      .header2 {
+        grid-column: 1/4;
+        grid-row: 2/3;
+        background-color: white;
+        direction: rtl;
+        display: flex;
+      }
+      .menu {
+        grid-column: 1/4;
+        grid-row: 3/4;
+        background-color: white;
+        direction: rtl;
+        display: flex;
+      }
+      .menu a {
+        color: gray;
+        text-decoration: none;
+      }
+      .live {
+        grid-column: 1/4;
+        grid-row: 4/5;
+        background-color: white;
+        direction: rtl;
+        display: flex;
+        margin-left: 100px;
+        margin-right: 100px;
+        margin-top: -30px;
+      }
+      .live img {
+        width: 100px;
+        height: 100px;
+        border-radius: 50%;
+        border: 1px solid red;
+        margin: 10px;
+      }
+      .mein {
+        grid-column: 1/4;
+        grid-row: 5/6;
+        background-color: white;
+        direction: rtl;
+        display: flex;
+        margin-top: -60px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="grid-container">
+      <div class="header">
+        <img src="../lib/img/headerdj.gif" style="width: 100%" alt="" />
+      </div>
+      <div class="header2">
+        <div><img src="../lib/img/armdj.svg" alt="" /></div>
+        <div>
+          <button
+            style="
+              margin-right: 30px;
+              height: 40px;
+              width: 400px;
+              text-align: right;
+              border-radius: 5px;
+              padding: 10px;
+              border: 1px solid white;
+            "
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              fill="currentColor"
+              class="bi bi-search"
+              viewBox="0 0 16 16"
+            >
+              <path
+                d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0"
+              />
+            </svg>
+            جستجو
+          </button>
+        </div>
+        <div>
+          <button
+            style="
+              height: 40px;
+              width: 100px;
+              border-radius: 5px;
+              padding: 10px;
+              border: 1px solid white;
+              margin-right: 600px;
+              text-align: center;
+            "
+          >
+            ورود / ثبت نام
+          </button>
+        </div>
+        <div>
+          <button
+            style="
+              height: 40px;
+              width: 100px;
+              text-align: right;
+              border-radius: 5px;
+              padding: 10px;
+              border: 1px solid white;
+
+              text-align: center;
+            "
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              fill="currentColor"
+              class="bi bi-cart2"
+              viewBox="0 0 16 16"
+            >
+              <path
+                d="M0 2.5A.5.5 0 0 1 .5 2H2a.5.5 0 0 1 .485.379L2.89 4H14.5a.5.5 0 0 1 .485.621l-1.5 6A.5.5 0 0 1 13 11H4a.5.5 0 0 1-.485-.379L1.61 3H.5a.5.5 0 0 1-.5-.5M3.14 5l1.25 5h8.22l1.25-5zM5 13a1 1 0 1 0 0 2 1 1 0 0 0 0-2m-2 1a2 2 0 1 1 4 0 2 2 0 0 1-4 0m9-1a1 1 0 1 0 0 2 1 1 0 0 0 0-2m-2 1a2 2 0 1 1 4 0 2 2 0 0 1-4 0"
+              />
+            </svg>
+          </button>
+        </div>
+      </div>
+      <div class="menu">
+        <a href="#"
+          ><svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="16"
+            height="16"
+            fill="currentColor"
+            class="bi bi-list"
+            viewBox="0 0 16 16"
+          >
+            <path
+              fill-rule="evenodd"
+              d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5"
+            />
+          </svg>
+          دسته بندی کالاها</a
+        >
+        <a style="margin-right: 20px" href="#"
+          ><svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="16"
+            height="16"
+            fill="currentColor"
+            class="bi bi-percent"
+            viewBox="0 0 16 16"
+          >
+            <path
+              d="M13.442 2.558a.625.625 0 0 1 0 .884l-10 10a.625.625 0 1 1-.884-.884l10-10a.625.625 0 0 1 .884 0M4.5 6a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3m0 1a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5m7 6a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3m0 1a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5"
+            />
+          </svg>
+          شگفت انگیزها</a
+        >
+        <a style="margin-right: 20px" href="#"
+          ><svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="16"
+            height="16"
+            fill="currentColor"
+            class="bi bi-basket2-fill"
+            viewBox="0 0 16 16"
+          >
+            <path
+              d="M5.929 1.757a.5.5 0 1 0-.858-.514L2.217 6H.5a.5.5 0 0 0-.5.5v1a.5.5 0 0 0 .5.5h.623l1.844 6.456A.75.75 0 0 0 3.69 15h8.622a.75.75 0 0 0 .722-.544L14.877 8h.623a.5.5 0 0 0 .5-.5v-1a.5.5 0 0 0-.5-.5h-1.717L10.93 1.243a.5.5 0 1 0-.858.514L12.617 6H3.383zM4 10a1 1 0 0 1 2 0v2a1 1 0 1 1-2 0zm3 0a1 1 0 0 1 2 0v2a1 1 0 1 1-2 0zm4-1a1 1 0 0 1 1 1v2a1 1 0 1 1-2 0v-2a1 1 0 0 1 1-1"
+            /></svg
+          >سوپرمارکت</a
+        >
+        <a style="margin-right: 20px" href="#">طلای دیجیتال</a>
+        <a style="margin-right: 20px" href="#">پرفروش ترین ها</a>
+        <a style="margin-right: 20px" href="#"
+          ><svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="16"
+            height="16"
+            fill="currentColor"
+            class="bi bi-phone"
+            viewBox="0 0 16 16"
+          >
+            <path
+              d="M11 1a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1zM5 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2z"
+            />
+            <path d="M8 14a1 1 0 1 0 0-2 1 1 0 0 0 0 2" /></svg
+          >خرید کالای کارکرده</a
+        >
+        <a style="margin-right: 20px" href="#">سوالی دارید؟</a>
+        <a style="margin-right: 20px" href="#">در دیجی کالا بفروشید</a>
+        <button
+          style="
+            height: 40px;
+            width: 200px;
+            text-align: right;
+            border-radius: 20px;
+            padding: 10px;
+            border: 1px solid rgb(230, 200, 122);
+            margin-right: 440px;
+            text-align: center;
+            background-color: rgb(226, 202, 162);
+          "
+        >
+          شهر خود را انتخاب کنید
+        </button>
+      </div>
+      <div class="live">
+        <img src="../lib/img/dj1.jpg" alt="" />
+        <img src="../lib/img/dj2.jpg" alt="" />
+        <img src="../lib/img/dj3.jpg" alt="" />
+        <img src="../lib/img/dj4.jpg" alt="" />
+        <img src="../lib/img/dj5.jpg" alt="" />
+        <img src="../lib/img/dj6.jpg" alt="" />
+        <img src="../lib/img/dj1.jpg" alt="" />
+        <img src="../lib/img/dj2.jpg" alt="" />
+        <img src="../lib/img/dj3.jpg" alt="" />
+        <img src="../lib/img/dj4.jpg" alt="" />
+        <img src="../lib/img/dj5.jpg" alt="" />
+      </div>
+      <div class="mein">
+        <img style="width: 100%" src="../lib/img/dj7.webp" alt="" />
+      </div>
+    </div>
+  </body>
+</html>
